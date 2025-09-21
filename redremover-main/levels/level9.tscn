@@ -1,0 +1,86 @@
+[gd_scene load_steps=2 format=3 uid="uid://8d84iljrdgu5"]
+
+[ext_resource type="PackedScene" uid="uid://b1tf78krin8me" path="res://Block.tscn" id="1_tcv6n"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Block15" parent="." instance=ExtResource("1_tcv6n")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(515, 308)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block7" parent="." instance=ExtResource("1_tcv6n")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(643, 310)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block6" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(768, 376)
+
+[node name="Block21" parent="." instance=ExtResource("1_tcv6n")]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(578, 309)
+gravity_scale = 1.0
+type_id = 2
+
+[node name="Block20" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(578, 372)
+gravity_scale = 1.0
+
+[node name="Block19" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(517, 372)
+gravity_scale = 1.0
+
+[node name="Block16" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(640, 375)
+gravity_scale = 1.0
+
+[node name="Block24" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(397, 373)
+
+[node name="Block18" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(579, 436)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block23" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(519, 436)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block25" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(457, 436)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block11" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(394, 436)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block26" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(335, 436)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block12" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(826, 436)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block14" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(764, 436)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block9" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(701, 436)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block8" parent="." instance=ExtResource("1_tcv6n")]
+position = Vector2(642, 436)
+gravity_scale = 1.0
+freeze = true

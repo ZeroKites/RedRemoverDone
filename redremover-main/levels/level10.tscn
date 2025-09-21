@@ -1,0 +1,90 @@
+[gd_scene load_steps=2 format=3 uid="uid://ncmqghanpw5j"]
+
+[ext_resource type="PackedScene" uid="uid://b1tf78krin8me" path="res://Block.tscn" id="1_yeftp"]
+
+[node name="Node2D2" type="Node2D"]
+
+[node name="Block20" parent="." instance=ExtResource("1_yeftp")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(620, 492)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block19" parent="." instance=ExtResource("1_yeftp")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(554, 492)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block16" parent="." instance=ExtResource("1_yeftp")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(528, 428)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block14" parent="." instance=ExtResource("1_yeftp")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(594, 425)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block21" parent="." instance=ExtResource("1_yeftp")]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(564, 356)
+gravity_scale = 1.0
+type_id = 2
+
+[node name="Block17" parent="." instance=ExtResource("1_yeftp")]
+position = Vector2(537, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block23" parent="." instance=ExtResource("1_yeftp")]
+position = Vector2(477, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block24" parent="." instance=ExtResource("1_yeftp")]
+position = Vector2(415, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block10" parent="." instance=ExtResource("1_yeftp")]
+position = Vector2(352, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block25" parent="." instance=ExtResource("1_yeftp")]
+position = Vector2(293, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block13" parent="." instance=ExtResource("1_yeftp")]
+position = Vector2(844, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block12" parent="." instance=ExtResource("1_yeftp")]
+position = Vector2(784, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block11" parent="." instance=ExtResource("1_yeftp")]
+position = Vector2(722, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block9" parent="." instance=ExtResource("1_yeftp")]
+position = Vector2(659, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block8" parent="." instance=ExtResource("1_yeftp")]
+position = Vector2(600, 551)
+freeze = true
+
+[node name="Block22" parent="." instance=ExtResource("1_yeftp")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(490, 493)
+gravity_scale = 1.0
+type_id = 1

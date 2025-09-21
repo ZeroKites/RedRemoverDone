@@ -1,0 +1,94 @@
+[gd_scene load_steps=2 format=3 uid="uid://blrfdm4rp8y0x"]
+
+[ext_resource type="PackedScene" uid="uid://b1tf78krin8me" path="res://Block.tscn" id="1_58vug"]
+
+[node name="Node2D2" type="Node2D"]
+
+[node name="Block20" parent="." instance=ExtResource("1_58vug")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(537, 364)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block18" parent="." instance=ExtResource("1_58vug")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(536, 239)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block27" parent="." instance=ExtResource("1_58vug")]
+position = Vector2(494, 486)
+scale = Vector2(0.919727, 1.04567)
+gravity_scale = 1.0
+
+[node name="Block26" parent="." instance=ExtResource("1_58vug")]
+position = Vector2(579, 487)
+scale = Vector2(0.959024, 1.02258)
+gravity_scale = 1.0
+
+[node name="Block14" parent="." instance=ExtResource("1_58vug")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(537, 424)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block7" parent="." instance=ExtResource("1_58vug")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(537, 301)
+gravity_scale = 1.0
+type_id = 1
+
+[node name="Block21" parent="." instance=ExtResource("1_58vug")]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(536, 173)
+gravity_scale = 1.0
+type_id = 2
+
+[node name="Block17" parent="." instance=ExtResource("1_58vug")]
+position = Vector2(537, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block23" parent="." instance=ExtResource("1_58vug")]
+position = Vector2(477, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block24" parent="." instance=ExtResource("1_58vug")]
+position = Vector2(415, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block10" parent="." instance=ExtResource("1_58vug")]
+position = Vector2(352, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block25" parent="." instance=ExtResource("1_58vug")]
+position = Vector2(293, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block13" parent="." instance=ExtResource("1_58vug")]
+position = Vector2(844, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block12" parent="." instance=ExtResource("1_58vug")]
+position = Vector2(784, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block11" parent="." instance=ExtResource("1_58vug")]
+position = Vector2(722, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block9" parent="." instance=ExtResource("1_58vug")]
+position = Vector2(659, 551)
+gravity_scale = 1.0
+freeze = true
+
+[node name="Block8" parent="." instance=ExtResource("1_58vug")]
+position = Vector2(600, 551)
+freeze = true
